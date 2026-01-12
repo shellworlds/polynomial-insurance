@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+insurance_env/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Our generated files (keep them in repo but exclude from git)
+!visualizations/risk_distribution.png
+!visualizations/premium_vs_risk.png
+!broker_presentation.png
+
+# But ignore other generated images
+*.png
+*.jpg
+*.jpeg
+
+# Data files (can be regenerated)
+client_data.csv
+client_choices.csv
+
+# Reports
+broker_report.txt
+premium_models.txt
+
+# Python cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env
+.env.local

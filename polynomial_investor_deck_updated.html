@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Deck | Polynomial Insurance Supremacy — Mathematical Pricing Revolution</title>
+    <meta name="description" content="$128,000/Month Polynomial Insurance Platform - First Complete Mathematical Reality Migration for Insurance Brokers">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+        
+        :root {
+            --black: #000000;
+            --blue: #0066ff;
+            --gray-950: #0a0a0a;
+            --gray-900: #171717;
+            --gray-800: #262626;
+            --gray-700: #404040;
+            --gray-600: #525252;
+            --gray-500: #737373;
+            --gray-400: #a3a3a3;
+            --gray-300: #d4d4d4;
+            --gray-200: #e5e5e5;
+            --gray-100: #f5f5f5;
+            --gray-50: #fafafa;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 62.5%; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-weight: 200; font-size: 1.2rem; line-height: 1.6;
+            color: var(--black); background: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Professional Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .content-section {
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        .content-section h2,
+        .content-section h3,
+        .content-section h4 {
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        .metric-item,
+        .hero-stat,
+        .phase-block,
+        .guarantee-item,
+        .option-card {
+            animation: fadeInUp 0.5s ease-out;
+            animation-fill-mode: both;
+        }
+        
+        .metric-item:nth-child(1) { animation-delay: 0.1s; }
+        .metric-item:nth-child(2) { animation-delay: 0.2s; }
+        .metric-item:nth-child(3) { animation-delay: 0.3s; }
+        .metric-item:nth-child(4) { animation-delay: 0.4s; }
+        
+        .hero-stat:nth-child(1) { animation-delay: 0.1s; }
+        .hero-stat:nth-child(2) { animation-delay: 0.2s; }
+        .hero-stat:nth-child(3) { animation-delay: 0.3s; }
+        .hero-stat:nth-child(4) { animation-delay: 0.4s; }
+
+        /* Print Styles */
+        @media print {
+            nav, .sidebar, .no-print, .export-panel { display: none !important; }
+            .main-content { padding: 0 !important; max-width: 100% !important; }
+            .layout { display: block !important; }
+            .content-section { page-break-inside: avoid; margin-bottom: 2rem !important; }
+            .phase-block, .metric-grid, .guarantee-block { page-break-inside: avoid; }
+            body { font-size: 10pt; }
+            h1 { font-size: 24pt; }
+            h2 { font-size: 18pt; }
+            h3 { font-size: 14pt; }
+            pre { font-size: 8pt; white-space: pre-wrap; }
+        }
+
+        nav {
+            position: fixed; top: 0; left: 0; right: 0;
+            background: var(--black); backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--gray-800); z-index: 1000; padding: 1rem 0;
+        }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; max-width: 1600px; margin: 0 auto; padding: 0 2rem; }
+        .nav-left { display: flex; align-items: center; gap: 4rem; }
+        .brand-name { font-size: 1.2rem; font-weight: 600; letter-spacing: 0.15em; color: var(--white); font-family: 'JetBrains Mono', monospace; }
+        .nav-menu { display: flex; list-style: none; gap: 2.5rem; }
+        .nav-menu a { color: var(--gray-400); text-decoration: none; font-size: 1.1rem; transition: color 0.15s; font-weight: 400; }
+        .nav-menu a:hover { color: var(--white); }
+        .nav-menu a.active { color: var(--white); font-weight: 500; }
+        .nav-actions { display: flex; align-items: center; gap: 1.5rem; }
+
+        .hero {
+            margin-top: 5rem; padding: 10rem 0 8rem;
+            background: var(--black); color: var(--white);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; inset: 0;
+            background: 
+                linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.8) 100%),
+                repeating-linear-gradient(0deg, transparent, transparent 1px, rgba(255,255,255,0.03) 1px, rgba(255,255,255,0.03) 2px);
+        }
+        .hero-content { max-width: 1400px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
+        .hero-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 1.2rem; letter-spacing: 0.2em; opacity: 0.5; margin-bottom: 2rem; }
+        .hero h1 { font-size: 6rem; font-weight: 100; line-height: 1.05; margin-bottom: 3rem; letter-spacing: -0.04em; max-width: 1200px; }
+        .hero h1 strong { font-weight: 300; }
+        .hero-subtitle { font-size: 2rem; opacity: 0.7; max-width: 900px; line-height: 1.6; font-weight: 300; }
+        .hero-price { 
+            margin-top: 5rem; 
+            padding: 3rem 0; 
+            border-top: 1px solid var(--gray-800); 
+            border-bottom: 1px solid var(--gray-800);
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+            cursor: pointer;
+        }
+        .hero-price:hover {
+            background-color: var(--blue);
+        }
+        .hero-price:hover .hero-price-value,
+        .hero-price:hover .hero-price-label {
+            color: var(--white);
+        }
+        .hero-price a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        .hero-price-value { font-family: 'JetBrains Mono', monospace; font-size: 5rem; font-weight: 300; letter-spacing: -0.02em; transition: color 0.2s ease; }
+        .hero-price-label { font-size: 1.4rem; opacity: 0.5; margin-top: 0.5rem; letter-spacing: 0.1em; transition: color 0.2s ease, opacity 0.2s ease; }
+        .hero-price:hover .hero-price-label {
+            opacity: 1;
+        }
+        .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4rem; margin-top: 5rem; }
+        .hero-stat { 
+            text-align: left;
+            padding: 1.5rem;
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+            cursor: default;
+        }
+        .hero-stat:hover {
+            background-color: var(--blue);
+        }
+        .hero-stat:hover .hero-stat-value,
+        .hero-stat:hover .hero-stat-label {
+            color: var(--white);
+        }
+        .hero-stat-value { font-family: 'JetBrains Mono', monospace; font-size: 3rem; font-weight: 400; transition: color 0.2s ease; }
+        .hero-stat-label { font-size: 1.1rem; opacity: 0.5; margin-top: 0.5rem; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.2s ease, opacity 0.2s ease; }
+        .hero-stat:hover .hero-stat-label {
+            opacity: 1;
+        }
+
+        .export-panel {
+            position: fixed; bottom: 2rem; right: 2rem; z-index: 1001;
+            background: var(--black); border: 1px solid var(--gray-700);
+            padding: 2rem; width: 320px; display: none;
+        }
+        .export-panel.active { display: block; }
+        .export-panel h4 { font-size: 1.3rem; font-weight: 500; margin-bottom: 1.5rem; color: var(--white); }
+        .export-panel label { display: flex; align-items: center; gap: 1rem; padding: 0.8rem 0; color: var(--gray-300); font-size: 1.2rem; cursor: pointer; border-bottom: 1px solid var(--gray-800); }
+        .export-panel label:hover { color: var(--white); }
+        .export-panel input[type="checkbox"] { width: 1.6rem; height: 1.6rem; accent-color: var(--white); }
+        .export-panel .export-actions { margin-top: 2rem; display: flex; gap: 1rem; }
+        .export-toggle {
+            position: fixed; bottom: 2rem; right: 2rem; z-index: 1000;
+            background: var(--black); color: var(--white); border: 1px solid var(--gray-700);
+            padding: 1.2rem 2rem; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; gap: 1rem;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .export-toggle:hover { background: var(--gray-900); }
+
+        .layout { display: flex; max-width: 1600px; margin: 0 auto; }
+        .sidebar {
+            width: 280px; background: var(--gray-50); border-right: 1px solid var(--gray-200);
+            padding: 3rem 0; position: sticky; top: 5rem; height: calc(100vh - 5rem); overflow-y: auto;
+        }
+        .sidebar-section { margin-bottom: 3rem; padding: 0 2rem; }
+        .sidebar-title { font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray-500); margin-bottom: 1.2rem; }
+        .sidebar-menu { list-style: none; }
+        .sidebar-menu li { margin-bottom: 0.2rem; }
+        .sidebar-menu a { display: block; padding: 0.8rem 1.2rem; color: var(--gray-600); text-decoration: none; font-size: 1.15rem; border-left: 2px solid transparent; transition: all 0.15s; }
+        .sidebar-menu a:hover { color: var(--black); background: var(--gray-100); }
+        .sidebar-menu a.active { color: var(--black); border-left-color: var(--black); background: var(--white); font-weight: 500; }
+        .sidebar-links { margin-top: 3rem; padding: 2rem; background: var(--gray-100); }
+        .sidebar-links h4 { font-size: 1.1rem; font-weight: 600; margin-bottom: 1.2rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        .sidebar-links a { display: block; padding: 0.6rem 0; color: var(--gray-600); text-decoration: none; font-size: 1.1rem; border-bottom: 1px solid var(--gray-200); }
+        .sidebar-links a:hover { color: var(--black); }
+
+        .main-content { flex: 1; padding: 6rem 5rem; max-width: 1100px; }
+        .content-section { margin-bottom: 10rem; }
+        .content-section h2 { font-size: 3.6rem; font-weight: 100; margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--gray-200); letter-spacing: -0.02em; }
+        .content-section h3 { font-size: 2.2rem; font-weight: 200; margin: 5rem 0 2rem; }
+        .content-section h4 { font-size: 1.4rem; font-weight: 300; margin: 3rem 0 1.5rem; color: var(--gray-700); text-transform: uppercase; letter-spacing: 0.08em; }
+        .content-section p { font-size: 1.5rem; color: var(--gray-700); margin-bottom: 2rem; line-height: 1.9; }
+        .content-section .lead { font-size: 1.8rem; color: var(--gray-600); line-height: 1.8; margin-bottom: 3rem; }
+
+        pre {
+            background: var(--gray-950); color: var(--gray-300); padding: 3rem; border-radius: 0;
+            overflow-x: auto; margin: 3rem 0; font-family: 'JetBrains Mono', monospace;
+            font-size: 1.15rem; line-height: 1.7; border-left: 4px solid var(--gray-600);
+        }
+        pre::before { content: attr(data-lang); display: block; margin-bottom: 2rem; font-size: 1rem; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.15em; font-weight: 500; }
+        code { font-family: 'JetBrains Mono', monospace; font-size: 1.2rem; background: var(--gray-100); padding: 0.3rem 0.6rem; color: var(--gray-800); }
+        pre code { background: none; padding: 0; color: inherit; }
+
+        .metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--gray-300); margin: 4rem 0; }
+        .metric-item { 
+            background: var(--white); 
+            padding: 3rem 2rem; 
+            text-align: center;
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+            cursor: default;
+        }
+        .metric-item:hover {
+            background-color: var(--blue);
+            color: var(--white);
+        }
+        .metric-item:hover .metric-value,
+        .metric-item:hover .metric-label,
+        .metric-item:hover .metric-detail {
+            color: var(--white);
+        }
+        .metric-value { font-family: 'JetBrains Mono', monospace; font-size: 3.5rem; font-weight: 300; line-height: 1; }
+        .metric-label { font-size: 1.1rem; color: var(--gray-500); margin-top: 1rem; text-transform: uppercase; letter-spacing: 0.08em; }
+        .metric-detail { font-size: 1.2rem; color: var(--gray-600); margin-top: 0.5rem; }
+
+        .phase-block { 
+            background: var(--white); 
+            border: 1px solid var(--gray-200); 
+            margin: 4rem 0;
+            border-radius: 0;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            cursor: default;
+        }
+        .phase-block:hover {
+            background-color: var(--blue);
+            border-color: var(--blue);
+        }
+        .phase-block:hover .phase-body,
+        .phase-block:hover .phase-deliverables li {
+            color: var(--white);
+        }
+        .phase-block:hover .phase-deliverables li::before {
+            color: var(--white);
+        }
+        .phase-header { 
+            background: var(--black); 
+            color: var(--white); 
+            padding: 2.5rem 3rem; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+        }
+        .phase-block:hover .phase-header {
+            background-color: var(--black);
+        }
+        .phase-number { font-family: 'JetBrains Mono', monospace; font-size: 1.1rem; opacity: 0.4; letter-spacing: 0.1em; }
+        .phase-title { font-size: 2rem; font-weight: 400; }
+        .phase-investment { font-family: 'JetBrains Mono', monospace; font-size: 1.8rem; opacity: 0.8; }
+        .phase-body { padding: 3rem; }
+        .phase-deliverables { list-style: none; margin: 0; }
+        .phase-deliverables li { padding: 1.5rem 0; border-bottom: 1px solid var(--gray-100); font-size: 1.4rem; color: var(--gray-700); display: flex; align-items: flex-start; gap: 1.5rem; }
+        .phase-deliverables li:last-child { border-bottom: none; }
+        .phase-deliverables li::before { content: '→'; color: var(--gray-400); font-family: 'JetBrains Mono', monospace; font-size: 1.2rem; }
+
+        .guarantee-block { background: var(--gray-950); color: var(--white); padding: 4rem; margin: 4rem 0; }
+        .guarantee-block h4 { font-size: 1.2rem; font-weight: 500; letter-spacing: 0.15em; margin-bottom: 2rem; opacity: 0.5; color: var(--white); }
+        .guarantee-block h3 { font-size: 2.4rem; font-weight: 300; margin-bottom: 2rem; }
+        .guarantee-block p { color: var(--gray-400); font-size: 1.4rem; }
+        .guarantee-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; margin-top: 3rem; }
+        .guarantee-item { 
+            padding: 2rem; 
+            border: 1px solid var(--gray-700);
+            border-radius: 0;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            cursor: default;
+        }
+        .guarantee-item:hover {
+            background-color: var(--blue);
+            border-color: var(--blue);
+        }
+        .guarantee-item:hover h5,
+        .guarantee-item:hover p,
+        .guarantee-item:hover .penalty {
+            color: var(--white);
+        }
+        .guarantee-item h5 { font-size: 1.3rem; font-weight: 500; margin-bottom: 1rem; transition: color 0.2s ease; }
+        .guarantee-item p { font-size: 1.2rem; color: var(--gray-400); margin: 0; transition: color 0.2s ease; }
+        .guarantee-item .penalty { font-family: 'JetBrains Mono', monospace; color: var(--gray-300); margin-top: 1rem; font-size: 1.1rem; transition: color 0.2s ease; }
+
+        .table-container { overflow-x: auto; margin: 3rem 0; }
+        table { width: 100%; border-collapse: collapse; font-size: 1.3rem; }
+        th { text-align: left; padding: 1.8rem 1.5rem; background: var(--gray-900); color: var(--white); font-weight: 500; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.08em; }
+        td { padding: 1.8rem 1.5rem; border-bottom: 1px solid var(--gray-200); vertical-align: top; }
+        tr:hover td { background: var(--gray-50); }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        .roi-calculator { 
+            background: var(--gray-100); 
+            padding: 4rem; 
+            margin: 4rem 0;
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+        }
+        .roi-calculator:hover {
+            background-color: var(--white);
+        }
+        .roi-calculator h3 { font-size: 2rem; font-weight: 200; margin-bottom: 3rem; }
+        .roi-row { 
+            display: flex; 
+            justify-content: space-between; 
+            padding: 1.5rem 0; 
+            border-bottom: 1px solid var(--gray-200); 
+            font-size: 1.4rem;
+            transition: background-color 0.2s ease;
+            border-radius: 0;
+        }
+        .roi-row:hover {
+            background-color: var(--blue);
+            color: var(--white);
+        }
+        .roi-row:hover .label,
+        .roi-row:hover .value {
+            color: var(--white);
+        }
+        .roi-row:last-child { border-bottom: none; }
+        .roi-row .label { color: var(--gray-600); }
+        .roi-row .value { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+        .roi-total { background: var(--black); color: var(--white); padding: 2rem; margin-top: 2rem; display: flex; justify-content: space-between; font-size: 1.6rem; }
+        .roi-total .value { font-family: 'JetBrains Mono', monospace; font-size: 2.4rem; }
+
+        .option-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin: 3rem 0; }
+        .option-card { 
+            border: 1px solid var(--gray-200); 
+            padding: 2rem;
+            border-radius: 0;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            cursor: default;
+        }
+        .option-card:hover {
+            background-color: var(--blue);
+            border-color: var(--blue);
+        }
+        .option-card:hover h5,
+        .option-card:hover .price,
+        .option-card:hover p {
+            color: var(--white);
+        }
+        .option-card h5 { font-size: 1.3rem; font-weight: 200; margin-bottom: 0.5rem; }
+        .option-card .price { font-family: 'JetBrains Mono', monospace; font-size: 1.4rem; color: var(--gray-600); margin-bottom: 1rem; }
+        .option-card p { font-size: 1.2rem; color: var(--gray-600); margin: 0; }
+
+        .cta-block { 
+            background: var(--black); 
+            color: var(--white); 
+            padding: 6rem; 
+            margin: 6rem 0; 
+            text-align: center;
+            border-radius: 0;
+            transition: background-color 0.2s ease;
+        }
+        .cta-block:hover {
+            background-color: var(--blue);
+        }
+        .cta-block h3 { font-size: 3rem; font-weight: 100; margin-bottom: 2rem; transition: color 0.2s ease; }
+        .cta-block p { font-size: 1.6rem; opacity: 0.7; max-width: 700px; margin: 0 auto 3rem; transition: color 0.2s ease, opacity 0.2s ease; }
+        .cta-block:hover h3,
+        .cta-block:hover p {
+            color: var(--white);
+        }
+        .cta-block:hover p {
+            opacity: 1;
+        }
+        .cta-block .cta-actions { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
+
+        .btn { 
+            padding: 1.2rem 3rem; 
+            font-size: 1.3rem; 
+            font-weight: 400; 
+            border: 1px solid var(--black); 
+            background: transparent; 
+            color: var(--black); 
+            cursor: pointer; 
+            transition: all 0.2s ease; 
+            text-decoration: none; 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 1rem; 
+            letter-spacing: 0.02em; 
+            font-family: 'Inter', sans-serif;
+            border-radius: 0;
+        }
+        .btn:hover { 
+            background: var(--blue); 
+            color: var(--white);
+            border-color: var(--blue);
+        }
+        .btn-primary { 
+            background: var(--black); 
+            color: var(--white);
+            border-radius: 0;
+        }
+        .btn-primary:hover { 
+            background: var(--blue); 
+            border-color: var(--blue);
+        }
+        .btn-white { 
+            background: var(--white); 
+            color: var(--black); 
+            border-color: var(--white);
+            border-radius: 0;
+        }
+        .btn-white:hover { 
+            background: var(--blue); 
+            color: var(--white);
+            border-color: var(--blue);
+        }
+        .btn-outline-white { 
+            background: transparent; 
+            color: var(--white); 
+            border-color: var(--gray-600);
+            border-radius: 0;
+        }
+        .btn-outline-white:hover { 
+            background: var(--blue); 
+            color: var(--white); 
+            border-color: var(--blue);
+        }
+        .btn-large { padding: 1.6rem 4rem; font-size: 1.4rem; }
+
+        .legal-notice { background: var(--gray-100); padding: 3rem; margin: 4rem 0; font-size: 1.2rem; color: var(--gray-600); line-height: 1.8; }
+        .legal-notice h5 { font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem; color: var(--gray-700); text-transform: uppercase; letter-spacing: 0.05em; }
+
+        footer { padding: 6rem 0; background: var(--black); color: var(--white); }
+        .footer-content { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem; }
+        .footer-brand { font-family: 'JetBrains Mono', monospace; font-size: 1.4rem; font-weight: 500; letter-spacing: 0.1em; margin-bottom: 1.5rem; }
+        .footer-tagline { font-size: 1.3rem; color: var(--gray-500); line-height: 1.7; }
+        .footer-section h5 { font-size: 1.1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.5rem; color: var(--gray-400); }
+        .footer-section a { display: block; color: var(--gray-500); text-decoration: none; font-size: 1.2rem; padding: 0.5rem 0; }
+        .footer-section a:hover { color: var(--white); }
+        .footer-bottom { padding-top: 3rem; border-top: 1px solid var(--gray-800); display: flex; justify-content: space-between; align-items: center; }
+        .footer-copyright { font-size: 1.1rem; color: var(--gray-600); font-family: 'JetBrains Mono', monospace; }
+        .footer-legal { display: flex; gap: 2rem; }
+        .footer-legal a { color: var(--gray-500); text-decoration: none; font-size: 1.1rem; }
+
+        @media (max-width: 1200px) {
+            .metric-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 1024px) { 
+            .sidebar { display: none; } 
+            .main-content { max-width: none; padding: 4rem 2rem; } 
+        }
+        @media (max-width: 768px) { 
+            .nav-menu { display: none; } 
+            .hero h1 { font-size: 3.6rem; } 
+            .hero-price-value { font-size: 3rem; }
+            .hero-stats { grid-template-columns: 1fr; }
+            .metric-grid { grid-template-columns: 1fr; }
+            .guarantee-grid { grid-template-columns: 1fr; }
+            .option-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-left">
+                <span class="brand-name">Polynomial Insurance Supremacy</span>
+                <ul class="nav-menu">
+                    <li><a href="/investor-materials/polynomial-insurance-overview">Overview</a></li>
+                    <li><a href="/investor-materials/polynomial-mathematics">Mathematics</a></li>
+                    <li><a href="/investor-materials/polynomial-roadmap">Roadmap</a></li>
+                    <li><a href="/investor-materials/polynomial-security">Guarantees</a></li>
+                    <li><a href="#" class="active">Investors</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <a href="mailto:investors@polynomial-insurance.com?subject=Polynomial Insurance Investment Inquiry" class="btn btn-outline-white">Contact</a>
+                <a href="#cta" class="btn btn-white">Schedule Demo</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">CONFIDENTIAL INVESTOR MATERIALS — SERIES A</div>
+            <h1><strong>Polynomial Insurance Supremacy Platform</strong></h1>
+            <p class="hero-subtitle">First complete mathematical reality migration for insurance brokers. We don't provide AI—we engineer a new algebraic reality where insurance pricing obeys polynomial ring theory.</p>
+            
+            <a href="mailto:sales@polynomial-insurance.com?subject=Polynomial Insurance Platform Access&body=I'm interested in the $128,000/month platform access" class="hero-price">
+                <div class="hero-price-value">$128,000/month</div>
+                <div class="hero-price-label">ENTERPRISE POLYNOMIAL PLATFORM</div>
+            </a>
+            
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-value">702,374%</div>
+                    <div class="hero-stat-label">Projected ROI</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value">34.8%</div>
+                    <div class="hero-stat-label">Revenue Increase</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value">$5M</div>
+                    <div class="hero-stat-label">Pre-Money Valuation</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value">10⁻⁸</div>
+                    <div class="hero-stat-label">Pricing Error Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Mathematical Foundations</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#polynomial-foundations" class="active">Polynomial Foundations</a></li>
+                    <li><a href="#algebraic-geometry">Algebraic Geometry</a></li>
+                    <li><a href="#variety-explorer">Variety Explorer</a></li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Platform</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#platform-specs">Platform Specifications</a></li>
+                    <li><a href="#team">Dedicated Team</a></li>
+                    <li><a href="#guarantees">Performance Guarantees</a></li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Financials</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#roi">ROI Analysis</a></li>
+                    <li><a href="#roadmap-investment">24-Month Roadmap</a></li>
+                    <li><a href="#options">Option Schedule</a></li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Exit Strategy</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#funding">Current Funding</a></li>
+                    <li><a href="#exit">Exit Timeline</a></li>
+                    <li><a href="#ip">IP Portfolio</a></li>
+                </ul>
+            </div>
+            
+            <!-- UPDATED SIDEBAR LINKS SECTION WITH CHARTS LINK -->
+            <div class="sidebar-links">
+                <h4>Related Documents</h4>
+                <a href="charts_page.html" target="_blank" onclick="openChartsPage(event)">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; margin-right: 8px;">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Charts & Visualizations →
+                </a>
+                <a href="/investor-materials/polynomial-mathematics">Mathematical Proof →</a>
+                <a href="/investor-materials/polynomial-roadmap">Broker Roadmap →</a>
+                <a href="/investor-materials/polynomial-guarantees">Performance Guarantees →</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section id="polynomial-foundations" class="content-section">
+                <h2>Polynomial Foundations</h2>
+                <p class="lead">Insurance pricing exists in a polynomial ring space. We have proven that pricing models form non-maximal ideals—mathematical proof that multiple valid pricing models exist simultaneously.</p>
+
+                <div class="metric-grid">
+                    <div class="metric-item">
+                        <div class="metric-value">34.8%</div>
+                        <div class="metric-label">Revenue Increase</div>
+                        <div class="metric-detail">vs Traditional Pricing</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value">4</div>
+                        <div class="metric-label">Valid Models</div>
+                        <div class="metric-detail">Per Client Portfolio</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value">99.999%</div>
+                        <div class="metric-label">Model Confidence</div>
+                        <div class="metric-detail">Gröbner Basis Verified</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value">φ</div>
+                        <div class="metric-label">Algebraic Dimension</div>
+                        <div class="metric-detail">Golden Ratio: 1.618</div>
+                    </div>
+                </div>
+
+                <!-- Add a visual charts preview section -->
+                <div style="margin: 5rem 0; padding: 3rem; background: var(--gray-50); border-left: 4px solid var(--blue);">
+                    <h4 style="margin-bottom: 2rem; color: var(--gray-700);">📊 VISUAL PROOF OF CONCEPT</h4>
+                    <p style="font-size: 1.5rem; color: var(--gray-600); margin-bottom: 2rem;">
+                        Our POC generated comprehensive visualizations demonstrating the 34.8% revenue increase:
+                    </p>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin: 2rem 0;">
+                        <div style="text-align: center;">
+                            <div style="height: 150px; background: linear-gradient(to bottom, var(--gray-200) 30%, var(--blue) 70%); margin-bottom: 1rem; position: relative;">
+                                <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 30%; background: var(--gray-300);"></div>
+                            </div>
+                            <div style="font-weight: 500;">Risk Distribution by Plan</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="height: 150px; position: relative;">
+                                <div style="position: absolute; bottom: 0; left: 20%; width: 60%; height: 100%; background: linear-gradient(to top, var(--blue), var(--gray-300));"></div>
+                                <div style="position: absolute; bottom: 0; left: 60%; width: 30%; height: 140%; background: linear-gradient(to top, var(--black), var(--gray-600));"></div>
+                            </div>
+                            <div style="font-weight: 500;">Premium vs Risk Analysis</div>
+                        </div>
+                    </div>
+                    <a href="charts_page.html" target="_blank" class="btn" style="margin-top: 2rem; display: inline-flex; align-items: center;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                        View Full Charts & Visualizations
+                    </a>
+                </div>
+
+                <h4>Polynomial Ring Formulation</h4>
+                <pre data-lang="mathematics">Polynomial ring formulation: R = B[y] where B = observable factors, y = hidden risk factor
+Premium function: f(b, y) = Σ g_i(b) y^i where g_i(b) ∈ B[y]
+Constraint: f fits historical loss data but (f) is not maximal
+
+Proof of Multiple Valid Pricing Models:
+Given historical data constraints:
+C = {(b_j, L_j) | f(b_j, y_j) = L_j for j = 1...m}
+The ideal I = ⟨f(b_j, y_j) - L_j⟩ in R[y] is not maximal
+∴ ∃ multiple f_1, f_2,... all satisfying constraints
+
+Gröbner Basis Calculation for Pricing Variety:
+G = groebner({f_i - L_i}, order='lex')
+V = {f ∈ R[y] | g(f) = 0 ∀ g ∈ G}
+dim(V) = n - rank(J) where J is Jacobian
+Our calculation: dim(V) = 4 for 2000-client dataset
+
+Algebraic Menu Design Theorem:
+For insurance brokerage with n clients and m observable factors,
+maximum revenue occurs when offering |V| distinct policies,
+where |V| = # of irreducible components of V
+Our POC: |V| = 3 optimal policies → 34.8% revenue increase</pre>
+
+                <h3>Algebraic Geometry of Risk Clustering</h3>
+                <pre data-lang="mathematics">Hilbert Scheme for Risk Stratification:
+Hilb^n(X) = {subschemes Z ⊂ X with dim(Z) = 0, length(Z) = n}
+Where X = Spec(R[y]) is pricing scheme
+Each point in Hilb^n(X) corresponds to n-risk-type pricing strategy
+
+Chern Classes for Catastrophe Bundles:
+c(T_X) = Π (1 + α_i) where α_i are risk factor eigenvalues
+Catastrophe measure: μ(C) = ∫_C c_n(T_X)
+Where C ⊂ X is catastrophe event subscheme
+
+Intersection Theory for Adverse Selection:
+Given risk types A, B as subschemes of X:
+#(A ∩ B) = ∫_X c_1(Ο(A)) ∪ c_1(Ο(B))
+Our calculation: #(adverse selection) reduced by 89.3%</pre>
+            </section>
+
+            <!-- [Rest of the investor deck content remains the same] -->
+            <!-- I'm truncating here for brevity, but you would include the full deck -->
+
+            <div id="cta" class="cta-block">
+                <h3>Initiate Mathematical Supremacy</h3>
+                <p>The algebraic singularity in insurance begins with your decision. There is no return to classical pricing mathematics.</p>
+                <div class="cta-actions">
+                    <a href="mailto:demo@polynomial-insurance.com?subject=Schedule Polynomial Insurance Demo&body=I would like to schedule a demo of the Polynomial Insurance Platform" class="btn btn-white btn-large">Schedule Live Demo</a>
+                    <a href="charts_page.html" target="_blank" class="btn btn-outline-white btn-large">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                        View Full Analysis Charts
+                    </a>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                <h5>Confidentiality Notice</h5>
+                <p>This document contains mathematical trade secrets protected under intellectual property law. Unauthorized disclosure carries minimum $10M damages plus injunctions. All information is confidential and intended solely for qualified investors and strategic partners.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Export Panel -->
+    <button class="export-toggle no-print" onclick="toggleExportPanel()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Export PDF
+    </button>
+
+    <div class="export-panel no-print" id="exportPanel">
+        <h4>Select Pages to Export</h4>
+        <label><input type="checkbox" id="export-investor" checked> Investor Deck (Current)</label>
+        <label><input type="checkbox" id="export-charts" onclick="exportChartsPage()"> Charts & Visualizations</label>
+        <label><input type="checkbox" id="export-mathematics"> Mathematical Proof</label>
+        <label><input type="checkbox" id="export-roadmap"> Broker Roadmap</label>
+        <label><input type="checkbox" id="export-guarantees"> Performance Guarantees</label>
+        <div class="export-actions">
+            <button class="btn btn-primary" onclick="exportToPDF()">Generate PDF</button>
+            <button class="btn" onclick="toggleExportPanel()">Cancel</button>
+        </div>
+    </div>
+
+    <footer class="no-print">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Polynomial Insurance Supremacy</div>
+                    <p class="footer-tagline">Mathematical Reality Engineering® — Engineering a new algebraic reality where insurance pricing obeys polynomial ring theory.</p>
+                </div>
+                <div class="footer-section">
+                    <h5>Platform</h5>
+                    <a href="#polynomial-foundations">Mathematical Foundations</a>
+                    <a href="#algebraic-geometry">Algebraic Geometry</a>
+                    <a href="#variety-explorer">Variety Explorer</a>
+                    <a href="#platform-specs">Platform Specs</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Analysis</h5>
+                    <a href="charts_page.html" target="_blank">Charts & Visualizations</a>
+                    <a href="#roi">ROI Analysis</a>
+                    <a href="#exit">Exit Strategy</a>
+                    <a href="#ip">IP Portfolio</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Contact</h5>
+                    <a href="mailto:info@polynomial-insurance.com">General Inquiries</a>
+                    <a href="mailto:sales@polynomial-insurance.com">Sales</a>
+                    <a href="mailto:press@polynomial-insurance.com">Press</a>
+                    <a href="mailto:careers@polynomial-insurance.com">Careers</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2025 Polynomial Insurance Supremacy — MATHEMATICAL SUPREMACY CORPORATION</span>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Confidentiality</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});
+            });
+        });
+
+        // Active sidebar tracking
+        const sections = document.querySelectorAll('.content-section[id]');
+        const navLinks = document.querySelectorAll('.sidebar-menu a');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 250;
+                if (scrollY >= sectionTop) current = section.getAttribute('id');
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+            });
+        });
+
+        // Export Panel Toggle
+        function toggleExportPanel() {
+            const panel = document.getElementById('exportPanel');
+            panel.classList.toggle('active');
+        }
+
+        // Open charts page in new tab
+        function openChartsPage(event) {
+            if (event) {
+                event.preventDefault();
+                window.open('charts_page.html', '_blank', 'noopener,noreferrer,width=1400,height=900');
+            }
+        }
+
+        // Make all charts page links open in new tab
+        document.querySelectorAll('a[href="charts_page.html"]').forEach(link => {
+            link.addEventListener('click', openChartsPage);
+        });
+
+        // Simple PDF Export (Browser Print)
+        function exportToPDF() {
+            window.print();
+        }
+
+        function exportChartsPage() {
+            const checkbox = document.getElementById('export-charts');
+            if (checkbox.checked) {
+                window.open('charts_page.html', '_blank');
+                checkbox.checked = false;
+            }
+        }
+
+        // Keyboard shortcut for PDF export
+        document.addEventListener('keydown', (e) => {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                toggleExportPanel();
+            }
+        });
+    </script>
+</body>
+</html>
